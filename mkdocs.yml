@@ -23,6 +23,8 @@ nav:
       - "Normas del taller": "00-normas/normas_taller.md"
       - "PR201 — Crimpado de latiguillos UTP": "taller/pr201-guia-crimpado.md"
       - "PR301 — NIC y WLAN real": "taller/pr301-guia-wlan.md"
+  - Repaso:
+      - "Temas 1 a 3": "repaso/ficha-t1-t3.md"
   - Certificación:
       - "Certificación CCNA y +1": "certificacion/index.md"
       - "Packet Tracer (inicio)": "certificacion/packet-tracer.md"
