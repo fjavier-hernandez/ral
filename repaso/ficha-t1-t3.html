@@ -1,0 +1,1793 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Quince ejercicios para repasar en el cuaderno la arquitectura de redes, los medios de transmisión y el cableado estructurado.">
+      
+      
+      
+        <link rel="canonical" href="https://fjavier-hernandez.github.io/ral/repaso/ficha-t1-t3.html">
+      
+      
+        <link rel="prev" href="../taller/pr301-guia-wlan.html">
+      
+      
+        <link rel="next" href="soluciones-ficha-repaso-t1-t3.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../img/ral.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Repaso de los temas 1 a 3 - Redes de Área Local</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-0CPJP88MBF"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-0CPJP88MBF",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-0CPJP88MBF",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>if("undefined"!=typeof __md_analytics){var consent=__md_get("__consent");consent&&consent.analytics&&__md_analytics()}</script>
+  
+
+    
+    
+  
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Repaso de los temas 1 a 3 - Redes de Área Local" />
+<meta property="og:description" content="Quince ejercicios para repasar en el cuaderno la arquitectura de redes, los medios de transmisión y el cableado estructurado." />
+<meta property="og:image" content="https://fjavier-hernandez.github.io/ral/assets/images/social/repaso/ficha-t1-t3.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:url" content="https://fjavier-hernandez.github.io/ral/repaso/ficha-t1-t3.html" />
+<meta property="twitter:card" content="summary_large_image" />
+<meta property="twitter:title" content="Repaso de los temas 1 a 3 - Redes de Área Local" />
+<meta property="twitter:description" content="Quince ejercicios para repasar en el cuaderno la arquitectura de redes, los medios de transmisión y el cableado estructurado." />
+<meta property="twitter:image" content="https://fjavier-hernandez.github.io/ral/assets/images/social/repaso/ficha-t1-t3.png" />
+</head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="javi" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#repaso-de-los-temas-1-a-3" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../index.html" title="Redes de Área Local" class="md-header__button md-logo" aria-label="Redes de Área Local" data-md-component="logo">
+      
+  <img src="../img/ral.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Redes de Área Local
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Repaso de los temas 1 a 3
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="javi" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Cambiar a modo noche"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo noche" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 6H7c-3.31 0-6 2.69-6 6s2.69 6 6 6h10c3.31 0 6-2.69 6-6s-2.69-6-6-6m0 10H7c-2.21 0-4-1.79-4-4s1.79-4 4-4h10c2.21 0 4 1.79 4 4s-1.79 4-4 4M7 9c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Cambiar a modo día"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo día" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7H7a5 5 0 0 0-5 5 5 5 0 0 0 5 5h10a5 5 0 0 0 5-5 5 5 0 0 0-5-5m0 8a3 3 0 0 1-3-3 3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1-3 3"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Redes de Área Local" class="md-nav__button md-logo" aria-label="Redes de Área Local" data-md-component="logo">
+      
+  <img src="../img/ral.svg" alt="logo">
+
+    </a>
+    Redes de Área Local
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-introduccion-arquitectura/tema1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Introducción. Arquitectura de redes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-medios-capa-fisica/tema2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Medios de transmisión y capa física
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-cableado-estructurado/tema3.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Cableado estructurado y componentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-capa-enlace/tema4.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Capa de enlace
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taller
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Taller
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../00-normas/normas_taller.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Normas del taller
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../taller/pr201-guia-crimpado.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PR201 — Crimpado de latiguillos UTP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../taller/pr301-guia-wlan.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PR301 — NIC y WLAN real
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Repaso
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Repaso
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Temas 1 a 3
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="ficha-t1-t3.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Temas 1 a 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tema-1-arquitectura-de-red" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tema 1. Arquitectura de red
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tema 1. Arquitectura de red">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-1-extension-geografica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 1. Extensión geográfica
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-2-topologia-en-estrella-dte-y-dce" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 2. Topología en estrella, DTE y DCE
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-3-modelos-y-encapsulacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 3. Modelos y encapsulación
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-4-dominios-de-colision-y-de-difusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 4. Dominios de colisión y de difusión
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tema-2-medios-de-transmision-y-capa-fisica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tema 2. Medios de transmisión y capa física
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tema 2. Medios de transmisión y capa física">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-5-categorias-del-par-trenzado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 5. Categorías del par trenzado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-6-colores-t568b-y-tipo-de-latiguillo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 6. Colores T568B y tipo de latiguillo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-7-ancho-de-banda-y-rendimiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 7. Ancho de banda y rendimiento
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-8-fibra-multimodo-y-monomodo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 8. Fibra multimodo y monomodo
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tema-3-cableado-estructurado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tema 3. Cableado estructurado
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tema 3. Cableado estructurado">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-9-que-es-el-cableado-estructurado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 9. Qué es el cableado estructurado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-10-ocupacion-del-armario" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 10. Ocupación del armario
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-11-el-canal-de-cobre-de-100-m" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 11. El canal de cobre de 100 m
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-12-perdidas-de-un-troncal-de-fibra" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 12. Pérdidas de un troncal de fibra
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-13-tomas-de-la-planta-y-local-del-armario" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 13. Tomas de la planta y local del armario
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-14-dispositivos-y-su-capa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 14. Dispositivos y su capa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-15-diseno-de-cableado-estructurado-en-dos-edificios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 15. Diseño de cableado estructurado en dos edificios
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="soluciones-ficha-repaso-t1-t3.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Soluciones de los temas 1 a 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../certificacion/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Certificación
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_8" id="__nav_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Certificación
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../certificacion/packet-tracer.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Packet Tracer (inicio)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../certificacion/pr202-capa-fisica.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PR202 — Conectar la capa física
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../certificacion/pr303-wlan-packet-tracer.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PR303 — WLAN (Packet Tracer)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../certificacion/pr103-primera-red.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PR103 — Mi primera red
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../certificacion/pr102-modelos-osi.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PR102 — Modelos OSI/TCP (opcional)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tema-1-arquitectura-de-red" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tema 1. Arquitectura de red
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tema 1. Arquitectura de red">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-1-extension-geografica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 1. Extensión geográfica
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-2-topologia-en-estrella-dte-y-dce" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 2. Topología en estrella, DTE y DCE
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-3-modelos-y-encapsulacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 3. Modelos y encapsulación
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-4-dominios-de-colision-y-de-difusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 4. Dominios de colisión y de difusión
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tema-2-medios-de-transmision-y-capa-fisica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tema 2. Medios de transmisión y capa física
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tema 2. Medios de transmisión y capa física">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-5-categorias-del-par-trenzado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 5. Categorías del par trenzado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-6-colores-t568b-y-tipo-de-latiguillo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 6. Colores T568B y tipo de latiguillo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-7-ancho-de-banda-y-rendimiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 7. Ancho de banda y rendimiento
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-8-fibra-multimodo-y-monomodo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 8. Fibra multimodo y monomodo
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tema-3-cableado-estructurado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tema 3. Cableado estructurado
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tema 3. Cableado estructurado">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-9-que-es-el-cableado-estructurado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 9. Qué es el cableado estructurado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-10-ocupacion-del-armario" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 10. Ocupación del armario
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-11-el-canal-de-cobre-de-100-m" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 11. El canal de cobre de 100 m
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-12-perdidas-de-un-troncal-de-fibra" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 12. Pérdidas de un troncal de fibra
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-13-tomas-de-la-planta-y-local-del-armario" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 13. Tomas de la planta y local del armario
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-14-dispositivos-y-su-capa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 14. Dispositivos y su capa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-15-diseno-de-cableado-estructurado-en-dos-edificios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejercicio 15. Diseño de cableado estructurado en dos edificios
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="repaso-de-los-temas-1-a-3">Repaso de los temas 1 a 3<a class="headerlink" href="#repaso-de-los-temas-1-a-3" title="Permanent link">&para;</a></h1>
+<p>Los ejercicios de esta página repasan los tres primeros temas: la arquitectura de la red, los medios de transmisión y la capa física, y el cableado estructurado. Sirven para comprobar que sabes clasificar un caso, explicar un concepto y calcular con los datos del enunciado. Lo que necesitas ya está en el <a href="../01-introduccion-arquitectura/tema1.html">Tema 1</a>, el <a href="../02-medios-capa-fisica/tema2.html">Tema 2</a> y el <a href="../03-cableado-estructurado/tema3.html">Tema 3</a>. Cada bloque enlaza con su tema por si quieres releerlo antes de empezar. Las respuestas se escriben en el cuaderno.</p>
+<div class="admonition tip">
+<p class="admonition-title">Cómo trabajar este repaso</p>
+<p>Hazlo en el cuaderno, en silencio y sin el ordenador. Lee el enunciado, cierra estas páginas y responde con lo que recuerdas.</p>
+<p>En cada cálculo escribe la operación completa, con las unidades, y explica qué representa cada cifra. Si un enlace cumple la norma o no la cumple, justifica cada tramo con su propio límite. Si terminas antes, revisa esas justificaciones. El contraste con los temas se hace en clase, cuando el repaso ya está escrito.</p>
+</div>
+<h2 id="tema-1-arquitectura-de-red">Tema 1. Arquitectura de red<a class="headerlink" href="#tema-1-arquitectura-de-red" title="Permanent link">&para;</a></h2>
+<p>Los cuatro primeros ejercicios trabajan la extensión de la red, la topología en estrella, los modelos de capas y los dominios de colisión y de difusión. El desarrollo está en el <a href="../01-introduccion-arquitectura/tema1.html">Tema 1</a>.</p>
+<h3 id="ejercicio-1-extension-geografica">Ejercicio 1. Extensión geográfica<a class="headerlink" href="#ejercicio-1-extension-geografica" title="Permanent link">&para;</a></h3>
+<p>Clasifica cada caso según su extensión geográfica: red de área personal (PAN, <em>Personal Area Network</em>), red de área local (LAN, <em>Local Area Network</em>), red de área metropolitana (MAN, <em>Metropolitan Area Network</em>) o red de área amplia (WAN, <em>Wide Area Network</em>). Añade un ejemplo real, distinto del enunciado, para una LAN y para una WAN.</p>
+<ul>
+<li>a) Los auriculares Bluetooth de un teléfono.</li>
+<li>b) Los equipos de un aula unidos a un switch.</li>
+<li>c) La red de un ayuntamiento que cubre toda la ciudad.</li>
+<li>d) La conexión de una sede en Elche con otra en Alicante a través de Internet.</li>
+</ul>
+<h3 id="ejercicio-2-topologia-en-estrella-dte-y-dce">Ejercicio 2. Topología en estrella, DTE y DCE<a class="headerlink" href="#ejercicio-2-topologia-en-estrella-dte-y-dce" title="Permanent link">&para;</a></h3>
+<p>Explica qué es la topología en estrella y cita una ventaja y una desventaja. En un aula con un switch y varios equipos, indica dos ejemplos de equipo terminal de datos (DTE, <em>Data Terminal Equipment</em>) y dos de equipo de terminación del circuito de datos (DCE, <em>Data Circuit-terminating Equipment</em>).</p>
+<h3 id="ejercicio-3-modelos-y-encapsulacion">Ejercicio 3. Modelos y encapsulación<a class="headerlink" href="#ejercicio-3-modelos-y-encapsulacion" title="Permanent link">&para;</a></h3>
+<p><strong>a)</strong> Nombra las siete capas del modelo de interconexión de sistemas abiertos (OSI, <em>Open Systems Interconnection</em>) y las cuatro del modelo TCP/IP (protocolo de control de transmisión / protocolo de Internet, <em>Transmission Control Protocol / Internet Protocol</em>). Indica la equivalencia entre ambos.</p>
+<p><strong>b)</strong> Un ordenador personal (PC, <em>Personal Computer</em>) del aula solicita una página web. Ordena estas unidades de datos de protocolo (PDU, <em>Protocol Data Unit</em>) de la capa superior a la inferior: bits, trama, datos de aplicación, paquete y segmento. Explica qué cabecera se añade en cada paso de la encapsulación.</p>
+<h3 id="ejercicio-4-dominios-de-colision-y-de-difusion">Ejercicio 4. Dominios de colisión y de difusión<a class="headerlink" href="#ejercicio-4-dominios-de-colision-y-de-difusion" title="Permanent link">&para;</a></h3>
+<p>Dibuja esta red en el cuaderno y responde a partir del dibujo. El router R1 tiene, en el único lado que se representa, un switch S1. De S1 cuelgan PC1, PC2 y PC3, y también un concentrador (<em>hub</em>) H1, del que cuelgan PC4, PC5 y PC6. ¿Cuántos dominios de colisión hay y cuántos de difusión? Justifica qué hace cada dispositivo (el concentrador, el switch y el router) con las colisiones y con las difusiones.</p>
+<h2 id="tema-2-medios-de-transmision-y-capa-fisica">Tema 2. Medios de transmisión y capa física<a class="headerlink" href="#tema-2-medios-de-transmision-y-capa-fisica" title="Permanent link">&para;</a></h2>
+<p>Los ejercicios 5 a 8 piden la tabla de categorías del par trenzado, el orden de colores del conector, la diferencia entre ancho de banda y rendimiento, y la comparación entre fibras. El desarrollo está en el <a href="../02-medios-capa-fisica/tema2.html">Tema 2</a>.</p>
+<h3 id="ejercicio-5-categorias-del-par-trenzado">Ejercicio 5. Categorías del par trenzado<a class="headerlink" href="#ejercicio-5-categorias-del-par-trenzado" title="Permanent link">&para;</a></h3>
+<p>Completa la tabla de categorías (Cat.) del par trenzado no apantallado (UTP, <em>Unshielded Twisted Pair</em>).</p>
+<table>
+<thead>
+<tr>
+<th>Categoría</th>
+<th>Ancho de banda aproximado</th>
+<th>Velocidad y distancia típicas</th>
+<th>Uso habitual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cat. 5e</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Cat. 6</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Cat. 6a</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Cat. 8</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>¿Qué categoría elegirías en un aula de obra nueva y por qué? Distingue la categoría del blindaje. Por ejemplo, un cable U/UTP (<em>Unshielded/Unshielded Twisted Pair</em>, sin pantalla ni en el conjunto ni en cada par) no es lo mismo que uno F/UTP (<em>Foiled/Unshielded Twisted Pair</em>, con pantalla de lámina en el conjunto y sin pantalla en cada par).</p>
+<h3 id="ejercicio-6-colores-t568b-y-tipo-de-latiguillo">Ejercicio 6. Colores T568B y tipo de latiguillo<a class="headerlink" href="#ejercicio-6-colores-t568b-y-tipo-de-latiguillo" title="Permanent link">&para;</a></h3>
+<p>Escribe el orden de colores de la norma T568B en los ocho pines del conector RJ-45 (<em>Registered Jack</em> 45, conector registrado). ¿Qué pares se intercambian respecto a la T568A? Explica la diferencia entre un latiguillo directo y uno cruzado, y di cuál usarías entre un PC y un switch.</p>
+<table>
+<thead>
+<tr>
+<th>Pin</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Color T568B</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="ejercicio-7-ancho-de-banda-y-rendimiento">Ejercicio 7. Ancho de banda y rendimiento<a class="headerlink" href="#ejercicio-7-ancho-de-banda-y-rendimiento" title="Permanent link">&para;</a></h3>
+<p>Explica la diferencia entre ancho de banda y rendimiento (<em>throughput</em>). Un enlace de 1 Gbit/s (gigabit por segundo) transfiere, en la práctica, 850 Mbit/s (megabit por segundo). ¿Cuál de las dos magnitudes es cada valor y por qué no coinciden?</p>
+<h3 id="ejercicio-8-fibra-multimodo-y-monomodo">Ejercicio 8. Fibra multimodo y monomodo<a class="headerlink" href="#ejercicio-8-fibra-multimodo-y-monomodo" title="Permanent link">&para;</a></h3>
+<p>Compara la fibra multimodo (MM, <em>Multi-Mode</em>) y la monomodo (SM, <em>Single-Mode</em>). Para cada una indica el diámetro aproximado del núcleo, la distancia habitual y la clase: OM3 u OM4 (<em>optical multimode</em>, multimodo óptico) u OS2 (<em>optical singlemode</em>, monomodo óptico).</p>
+<p>Indica el conector habitual en un armario actual, el LC (<em>Lucent Connector</em>, conector Lucent), y uno que aparece en instalaciones antiguas, el SC (<em>Subscriber Connector</em>, conector de abonado) o el ST (<em>Straight Tip</em>, punta recta). Cita dos precauciones de manipulación.</p>
+<p>Explica qué es la atenuación y qué es una interferencia electromagnética (EMI, <em>Electromagnetic Interference</em>), y cómo se reduce cada una.</p>
+<h2 id="tema-3-cableado-estructurado">Tema 3. Cableado estructurado<a class="headerlink" href="#tema-3-cableado-estructurado" title="Permanent link">&para;</a></h2>
+<p>Los ejercicios 9 a 14 aplican el sistema de cableado a un armario, a un canal de cobre, a un troncal de fibra y a la electrónica que va dentro del armario. El desarrollo está en el <a href="../03-cableado-estructurado/tema3.html">Tema 3</a>.</p>
+<h3 id="ejercicio-9-que-es-el-cableado-estructurado">Ejercicio 9. Qué es el cableado estructurado<a class="headerlink" href="#ejercicio-9-que-es-el-cableado-estructurado" title="Permanent link">&para;</a></h3>
+<p>Explica qué es un sistema de cableado estructurado y qué elementos lo forman: la toma de telecomunicaciones, el tendido horizontal, el panel de parcheo, el armario de comunicaciones (<em>rack</em>) y el tendido troncal (<em>backbone</em>). Explica las tres ideas de su diseño, que son la flexibilidad, la evolución y la centralización, con un ejemplo de aula. ¿Por qué el latiguillo que une un PC a un switch de mesa no es, por sí solo, cableado estructurado?</p>
+<h3 id="ejercicio-10-ocupacion-del-armario">Ejercicio 10. Ocupación del armario<a class="headerlink" href="#ejercicio-10-ocupacion-del-armario" title="Permanent link">&para;</a></h3>
+<p>En el armario de una planta hay que montar 2 paneles de parcheo de 24 puertos de 1 U (unidad de altura del rack), 1 switch de 48 puertos de 1 U, 2 pasahilos de 1 U y un distribuidor óptico (ODF, <em>Optical Distribution Frame</em>) de 1 U.</p>
+<p><strong>a)</strong> ¿Cuántas U ocupan estos elementos? Escribe la suma.</p>
+<p><strong>b)</strong> ¿Qué tamaño de armario elegirías (menos de 12 U, entre 12 y 25 U, o de suelo de más de 24 U) y por qué conviene dejar U libres?</p>
+<p><strong>c)</strong> ¿Qué es el estándar de 19 pulgadas y cómo se fija un equipo <em>rackeable</em>?</p>
+<h3 id="ejercicio-11-el-canal-de-cobre-de-100-m">Ejercicio 11. El canal de cobre de 100 m<a class="headerlink" href="#ejercicio-11-el-canal-de-cobre-de-100-m" title="Permanent link">&para;</a></h3>
+<p>El canal Ethernet de cobre mide 100 m (metros): 90 m de enlace permanente, desde la toma de usuario o toma de telecomunicaciones (TO, <em>Telecommunications Outlet</em>) hasta el panel, y unos 10 m de latiguillos, como máximo 5 m en cada extremo. Indica si cada enlace cumple la norma y justifícalo. No basta con comprobar que la suma sea menor de 100 m.</p>
+<table>
+<thead>
+<tr>
+<th>Enlace</th>
+<th>Latiguillo equipo–TO</th>
+<th>Enlace permanente TO–panel</th>
+<th>Latiguillo panel–switch</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>4 m</td>
+<td>86 m</td>
+<td>3 m</td>
+</tr>
+<tr>
+<td>B</td>
+<td>3 m</td>
+<td>91 m</td>
+<td>2 m</td>
+</tr>
+<tr>
+<td>C</td>
+<td>8 m</td>
+<td>82 m</td>
+<td>2 m</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ejercicio-12-perdidas-de-un-troncal-de-fibra">Ejercicio 12. Pérdidas de un troncal de fibra<a class="headerlink" href="#ejercicio-12-perdidas-de-un-troncal-de-fibra" title="Permanent link">&para;</a></h3>
+<p>Dos edificios se unen con un troncal monomodo de 10 km (kilómetros) a 1310 nm (nanómetros). Usa estos valores orientativos: la fibra atenúa 0,35 dB/km (decibelios por kilómetro), cada fusión atenúa 0,1 dB y cada conector atenúa 0,5 dB. Entre los dos armarios hay 4 fusiones y 4 conectores. El máximo que admite el equipo es 7,0 dB.</p>
+<p><strong>a)</strong> Calcula la pérdida total del enlace en una tabla, con el concepto, el cálculo y la pérdida.</p>
+<p><strong>b)</strong> ¿Cumple el enlace? ¿Qué margen queda?</p>
+<p><strong>c)</strong> En la comprobación, dos de las fusiones salen a 1 dB cada una en lugar de 0,1 dB. Calcula el nuevo total y explica qué debería hacer el técnico.</p>
+<table>
+<thead>
+<tr>
+<th>Concepto</th>
+<th>Cálculo</th>
+<th>Pérdida</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fibra</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Fusiones</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Conectores</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Total</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="ejercicio-13-tomas-de-la-planta-y-local-del-armario">Ejercicio 13. Tomas de la planta y local del armario<a class="headerlink" href="#ejercicio-13-tomas-de-la-planta-y-local-del-armario" title="Permanent link">&para;</a></h3>
+<p>En una planta hay un aula con 16 puestos de alumnado y 1 mesa de profesor, un despacho con 2 puestos y un pasillo. Cada puesto lleva 2 tomas de datos. El aula lleva 1 punto de acceso (AP, <em>Access Point</em>) y el pasillo lleva otro. Cada punto de acceso tiene su propia toma.</p>
+<p>Para el armario de planta hay dos locales. El local P, al fondo, no tiene ventilación, y la toma más lejana queda a 74 m de recorrido medido. El local Q, en el centro, tiene rejilla de ventilación, y la toma más lejana queda a 52 m. Esas distancias todavía no incluyen el margen del 25 %. El enlace permanente no debe superar 90 m.</p>
+<p><strong>a)</strong> Calcula el número total de tomas y el número de paneles de 24 puertos que necesitas. Indica cuántos puertos quedan de reserva.</p>
+<p><strong>b)</strong> Elige el local del armario. Aplica el 25 % de margen a los metros medidos y justifica la elección con los 90 m del enlace permanente y con la ventilación.</p>
+<p><strong>c)</strong> ¿Qué medio y qué clase usarías en el horizontal de esta planta y en un enlace de campus de 800 m hasta otro edificio? Justifícalo.</p>
+<h3 id="ejercicio-14-dispositivos-y-su-capa">Ejercicio 14. Dispositivos y su capa<a class="headerlink" href="#ejercicio-14-dispositivos-y-su-capa" title="Permanent link">&para;</a></h3>
+<p>Indica en qué capa del modelo OSI trabajan el repetidor, el concentrador (<em>hub</em>), el switch, el router y el AP, y cuál es la idea clave de cada uno. Explica cómo aprende el switch su tabla de direcciones de control de acceso al medio (MAC, <em>Media Access Control</em>) y qué hace con una trama cuyo destino todavía no conoce. ¿Por qué el switch no separa el dominio de difusión?</p>
+<h3 id="ejercicio-15-diseno-de-cableado-estructurado-en-dos-edificios">Ejercicio 15. Diseño de cableado estructurado en dos edificios<a class="headerlink" href="#ejercicio-15-diseno-de-cableado-estructurado-en-dos-edificios" title="Permanent link">&para;</a></h3>
+<p>Este ejercicio es un diseño completo, como la <strong><a href="../03-cableado-estructurado/tema3.html#ac305-propuesta-electronica-centro-educativo">AC305</a></strong> y la <strong><a href="../03-cableado-estructurado/tema3.html#pr304-diseno-cableado-estructurado">PR304</a></strong>. Un centro tiene dos edificios. En el <strong>edificio A</strong> (principal) está la sala de servidores, que hace de distribuidor de campus (CD, <em>Campus Distributor</em>) y de edificio (BD, <em>Building Distributor</em>), con la salida a Internet. Se construye un <strong>edificio B</strong> de una sola planta para los talleres, a <strong>220 m</strong> del edificio A por la canalización enterrada. El edificio B tiene:</p>
+<ul>
+<li>un taller con 20 puestos de alumnado y 1 mesa de profesor;</li>
+<li>un laboratorio con 10 puestos;</li>
+<li>una sala de profesorado con 4 puestos;</li>
+<li>un pasillo y un patio cubierto delante de la fachada.</li>
+</ul>
+<p>Aplica estas premisas, que son las de la PR304: cada puesto lleva <strong>2 tomas de datos</strong>; el taller y el laboratorio llevan <strong>1 AP interior</strong> cada uno y el patio <strong>1 AP exterior</strong>, cada AP con su propia toma; el enlace permanente no supera <strong>90 m</strong>; el latiguillo de usuario no supera <strong>5 m</strong>; a los metros medidos se les suma un <strong>25 %</strong> de margen; y el armario va en un local con ventilación. Para el armario de planta, que será el distribuidor de planta (FD, <em>Floor Distributor</em>), hay dos locales. El <strong>local R1</strong>, junto a la entrada, no tiene ventilación y la toma más lejana queda a <strong>80 m</strong> de recorrido medido. El <strong>local R2</strong>, en el centro del edificio, tiene rejilla de ventilación y la toma más lejana queda a <strong>60 m</strong>.</p>
+<p><strong>a)</strong> Calcula el número total de tomas, los paneles de parcheo de 24 puertos que necesitas y los puertos que quedan de reserva.</p>
+<p><strong>b)</strong> Elige el local del armario. Aplica el 25 % y justifica la elección con los 90 m y con la ventilación.</p>
+<p><strong>c)</strong> Indica el medio y la clase del horizontal y del enlace de campus entre los dos edificios. Calcula la pérdida del enlace de campus con 0,35 dB/km de fibra, 2 fusiones de 0,1 dB y 2 conectores de 0,5 dB, y di si cumple con un máximo de 7,0 dB.</p>
+<p><strong>d)</strong> Propón la electrónica, como en la AC305: switches del armario del edificio B (número de puertos, alimentación por Ethernet o PoE, <em>Power over Ethernet</em>, y puertos de fibra), qué hay en la sala de servidores del edificio A (router de salida, cortafuegos o <em>gateway</em> y switch de núcleo) y qué AP pones en interior y en exterior.</p>
+<p><strong>e)</strong> Dibuja el frontal del armario del edificio B con los paneles, los switches, los pasahilos, el repartidor óptico y la regleta. Suma las U, elige el tamaño del armario y deja U libres.</p>
+<p><strong>f)</strong> Cuenta los latiguillos de cobre que hacen falta en el armario y en los puestos, e indica su categoría y su longitud orientativa.</p>
+<p><strong>g)</strong> Propón un criterio de etiquetado para las tomas y los puertos del panel, y pon dos ejemplos.</p>
+<p><strong>h)</strong> Dibuja el esquema de la instalación con el horizontal, el FD del edificio B, el enlace de campus y el CD del edificio A.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie" >
+        
+          
+          <a href="../taller/pr301-guia-wlan.html" class="md-footer__link md-footer__link--prev" aria-label="Anterior: PR301 — NIC y WLAN real">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                PR301 — NIC y WLAN real
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="soluciones-ficha-repaso-t1-t3.html" class="md-footer__link md-footer__link--next" aria-label="Siguiente: Soluciones de los temas 1 a 3">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Siguiente
+              </span>
+              <div class="md-ellipsis">
+                Soluciones de los temas 1 a 3
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      2026-2027 Francisco Javier Hernández Illán - <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">Licencia CC BY-NC-SA</a>
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="mailto:<fj.hernandez@edu.gva.es>" target="_blank" rel="noopener" title="" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4l208 156a48 48 0 0 0 57.6 0l208-156c12.1-9.1 19.2-23.3 19.2-38.4 0-26.5-21.5-48-48-48zM0 196v188c0 35.3 28.7 64 64 64h384c35.3 0 64-28.7 64-64V196L313.6 344.8c-34.1 25.6-81.1 25.6-115.2 0z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.linkedin.com/in/fjavier-hernandez-illan" target="_blank" rel="noopener" title="www.linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+      <div class="md-consent" data-md-component="consent" id="__consent" hidden>
+        <div class="md-consent__overlay"></div>
+        <aside class="md-consent__inner">
+          <form class="md-consent__form md-grid md-typeset" name="consent">
+            
+
+
+  
+
+
+<h4>Consentimiento de cookie</h4>
+<p>Esta página de apuntes utiliza cookies para reconocer las visitas, medir la efectividad de la documentación y averiguar si encuentras aquello que buscas o cómo has llegado a estos apuntes. Con tu consentimiento, me ayudas a mejorar estos materiales.</p>
+<input class="md-toggle" type="checkbox" id="__settings" >
+<div class="md-consent__settings">
+  <ul class="task-list">
+    
+    
+      
+        
+  
+  
+    
+    
+  
+  <li class="task-list-item">
+    <label class="task-list-control">
+      <input type="checkbox" name="analytics" checked>
+      <span class="task-list-indicator"></span>
+      Google Analytics
+    </label>
+  </li>
+
+      
+    
+    
+      
+    
+    
+  </ul>
+</div>
+<div class="md-consent__controls">
+  
+    
+      <button class="md-button md-button--primary">Aceptar</button>
+    
+    
+    
+  
+    
+    
+    
+      <label class="md-button" for="__settings">Gestionar cookies</label>
+    
+  
+</div>
+          </form>
+        </aside>
+      </div>
+      <script>var consent=__md_get("__consent");if(consent)for(var input of document.forms.consent.elements)input.name&&(input.checked=consent[input.name]||!1);else"file:"!==location.protocol&&setTimeout((function(){document.querySelector("[data-md-component=consent]").hidden=!1}),250);var form=document.forms.consent;for(var action of["submit","reset"])form.addEventListener(action,(function(e){if(e.preventDefault(),"reset"===e.type)for(var n of document.forms.consent.elements)n.name&&(n.checked=!1);__md_set("__consent",Object.fromEntries(Array.from(new FormData(form).keys()).map((function(e){return[e,!0]})))),location.hash="",location.reload()}))</script>
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["header.autohide", "navigation.top", "navigation.tracking", "navigation.footer", "navigation.indexes", "content.code.annotate", "announce.dismiss", "toc.follow", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
