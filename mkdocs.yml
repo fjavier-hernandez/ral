@@ -8,6 +8,8 @@ use_directory_urls: false
 exclude_docs: |
   tema01.md
   _reserva/**
+  # Examen: para ocultar las soluciones del repaso T1-T3, quita la almohadilla de la línea siguiente y comenta su entrada en el nav.
+  # repaso/soluciones-ficha-repaso-t1-t3.md
 
 # Fuera de la navegación y, con exclude_docs, también de la build.
 not_in_nav: |
@@ -25,6 +27,8 @@ nav:
       - "PR301 — NIC y WLAN real": "taller/pr301-guia-wlan.md"
   - Repaso:
       - "Temas 1 a 3": "repaso/ficha-t1-t3.md"
+      # Soluciones visibles hasta el lunes 7-12. Para el examen, comenta esta línea y activa su exclude_docs.
+      - "Soluciones de los temas 1 a 3": "repaso/soluciones-ficha-repaso-t1-t3.md"
   - Certificación:
       - "Certificación CCNA y +1": "certificacion/index.md"
       - "Packet Tracer (inicio)": "certificacion/packet-tracer.md"

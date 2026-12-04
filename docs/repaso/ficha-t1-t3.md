@@ -1,6 +1,6 @@
 ---
 title: Repaso de los temas 1 a 3
-description: Catorce ejercicios para repasar en el cuaderno la arquitectura de redes, los medios de transmisión y el cableado estructurado.
+description: Quince ejercicios para repasar en el cuaderno la arquitectura de redes, los medios de transmisión y el cableado estructurado.
 ---
 
 # Repaso de los temas 1 a 3
@@ -136,3 +136,30 @@ Para el armario de planta hay dos locales. El local P, al fondo, no tiene ventil
 ### Ejercicio 14. Dispositivos y su capa
 
 Indica en qué capa del modelo OSI trabajan el repetidor, el concentrador (*hub*), el switch, el router y el AP, y cuál es la idea clave de cada uno. Explica cómo aprende el switch su tabla de direcciones de control de acceso al medio (MAC, *Media Access Control*) y qué hace con una trama cuyo destino todavía no conoce. ¿Por qué el switch no separa el dominio de difusión?
+
+### Ejercicio 15. Diseño de cableado estructurado en dos edificios
+
+Este ejercicio es un diseño completo, como la **[AC305](../03-cableado-estructurado/tema3.md#ac305-propuesta-electronica-centro-educativo)** y la **[PR304](../03-cableado-estructurado/tema3.md#pr304-diseno-cableado-estructurado)**. Un centro tiene dos edificios. En el **edificio A** (principal) está la sala de servidores, que hace de distribuidor de campus (CD, *Campus Distributor*) y de edificio (BD, *Building Distributor*), con la salida a Internet. Se construye un **edificio B** de una sola planta para los talleres, a **220 m** del edificio A por la canalización enterrada. El edificio B tiene:
+
+- un taller con 20 puestos de alumnado y 1 mesa de profesor;
+- un laboratorio con 10 puestos;
+- una sala de profesorado con 4 puestos;
+- un pasillo y un patio cubierto delante de la fachada.
+
+Aplica estas premisas, que son las de la PR304: cada puesto lleva **2 tomas de datos**; el taller y el laboratorio llevan **1 AP interior** cada uno y el patio **1 AP exterior**, cada AP con su propia toma; el enlace permanente no supera **90 m**; el latiguillo de usuario no supera **5 m**; a los metros medidos se les suma un **25 %** de margen; y el armario va en un local con ventilación. Para el armario de planta, que será el distribuidor de planta (FD, *Floor Distributor*), hay dos locales. El **local R1**, junto a la entrada, no tiene ventilación y la toma más lejana queda a **80 m** de recorrido medido. El **local R2**, en el centro del edificio, tiene rejilla de ventilación y la toma más lejana queda a **60 m**.
+
+**a)** Calcula el número total de tomas, los paneles de parcheo de 24 puertos que necesitas y los puertos que quedan de reserva.
+
+**b)** Elige el local del armario. Aplica el 25 % y justifica la elección con los 90 m y con la ventilación.
+
+**c)** Indica el medio y la clase del horizontal y del enlace de campus entre los dos edificios. Calcula la pérdida del enlace de campus con 0,35 dB/km de fibra, 2 fusiones de 0,1 dB y 2 conectores de 0,5 dB, y di si cumple con un máximo de 7,0 dB.
+
+**d)** Propón la electrónica, como en la AC305: switches del armario del edificio B (número de puertos, alimentación por Ethernet o PoE, *Power over Ethernet*, y puertos de fibra), qué hay en la sala de servidores del edificio A (router de salida, cortafuegos o *gateway* y switch de núcleo) y qué AP pones en interior y en exterior.
+
+**e)** Dibuja el frontal del armario del edificio B con los paneles, los switches, los pasahilos, el repartidor óptico y la regleta. Suma las U, elige el tamaño del armario y deja U libres.
+
+**f)** Cuenta los latiguillos de cobre que hacen falta en el armario y en los puestos, e indica su categoría y su longitud orientativa.
+
+**g)** Propón un criterio de etiquetado para las tomas y los puertos del panel, y pon dos ejemplos.
+
+**h)** Dibuja el esquema de la instalación con el horizontal, el FD del edificio B, el enlace de campus y el CD del edificio A.
